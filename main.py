@@ -72,12 +72,83 @@
 
 # print_my_animals("dog", age=10, name="Патрон")
 
-def only_positional(name, /):
-    print(f"Hello {name}")
+# def only_positional(name, /):
+#     print(f"Hello {name}")
 
 # only_positional(name = "Vova")
 
-def only_key_word(*, name):
-    print(f"Hello {name}")
+# def only_key_word(*, name):
+#     print(f"Hello {name}")
 
-only_key_word(name="Vova")
+# only_key_word(name="Vova")
+
+# print("data" + 10, "abc", sep=", ", end="!!!!!!!")
+
+# def my_sum(*nums):
+#     result = 0
+#     for i in nums:
+#         result += 1
+#     return result
+
+# print(my_sum(10, 12, 12))
+# print(my_sum(10, 12))
+# print(my_sum(10))
+# print(my_sum(10, 10, 10, 10, 10, 10))
+
+# def my_function(**data):
+#     print(type(data))
+#     for key in data:
+#         print(f"{key}: {data[key]}")
+
+# my_function(name="Vova", city="Odessa", job="Teacher")
+
+# def unpack_list(a, b, c):
+#     print(a, b, c, sep=", ")
+
+# my_list = [4, 5, 6]
+
+# unpack_list(*my_list)
+
+# def unpack_dictionary(fname, lname):
+#     print(fname, lname)
+
+# person = {
+#     "fname": "Anton",
+#     "lname": "Koval"
+# }
+
+# unpack_dictionary(**person)
+# global_var = 16 # глобальна лбласть видимості
+
+# def local_function(local_param):
+#     global global_var
+#     global_var = 10
+#     local_var = 10 # локальна область видимості
+#     print(local_param, local_var, global_var)
+
+# local_function(5)
+
+# print(global_var)
+# print(local_var)
+
+# def enclosing_func():
+
+#     enclosing_var = 10
+#     def inner_func():
+#         print("hello fron inner", enclosing_var)
+#     inner_func()
+
+# #inner_func()
+
+# enclosing_func()
+
+# def do_somthing():
+#     print("doing some stuff...")
+
+# def main():
+#     print("Start programm...")
+#     do_somthing()
+#     print("End of programm.")
+
+# if __name__ == "__main__":
+#     main()
