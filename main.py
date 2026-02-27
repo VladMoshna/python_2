@@ -40,9 +40,29 @@
 #     print("1 - Знайти контакт: \n2 - Продивитись всі контакти\n0 - Продивитись всі контакти: ")
 #     action = int(input("Оберіть дію: "))
 
-def print_greeting():
-    print("====================")
-    print("=== Hello, User! ===")
-    print("====================")
+# def print_greeting():
+#     print("====================")
+#     print("=== Hello, User! ===")
+#     print("====================")
 
-print_greeting()
+# def print_name_greeting(name: str = "guest"):
+#     print("====================")
+#     print(f"=== Hello, {name.upper()}! ===")
+#     print("====================")
+
+
+# print_name_greeting()
+# print_name_greeting("Anton")
+
+# def my_sum(num1: float, num2: float) -> float:
+#     return num1 + num2
+
+# result = my_sum(10, 12)
+# print(result)
+
+def print_full_name(first_name: str, last_name: str):
+    print(f"{last_name} {first_name}")
+
+
+print_full_name(last_name="Коваль", first_name="Антон")
+print_full_name("Антон", "Коваль")
