@@ -60,9 +60,24 @@
 # result = my_sum(10, 12)
 # print(result)
 
-def print_full_name(first_name: str, last_name: str):
-    print(f"{last_name} {first_name}")
+# def print_full_name(first_name: str, last_name: str):
+#     print(f"{last_name} {first_name}")
 
 
-print_full_name(last_name="Коваль", first_name="Антон")
-print_full_name("Антон", "Коваль")
+# print_full_name(last_name="Коваль", first_name="Антон")
+# print_full_name("Антон", "Коваль")
+
+# def print_my_animals(animal, name, age):
+#     print(f"I have {animal} {age} years old named {animal}")
+
+# print_my_animals("dog", age=10, name="Патрон")
+
+def only_positional(name, /):
+    print(f"Hello {name}")
+
+# only_positional(name = "Vova")
+
+def only_key_word(*, name):
+    print(f"Hello {name}")
+
+only_key_word(name="Vova")
